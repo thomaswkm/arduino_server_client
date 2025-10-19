@@ -1,0 +1,19 @@
+meta {
+  name: Turn off LED (ms)
+  type: http
+  seq: 5
+}
+
+get {
+  url: http://192.168.1.46/led/off?ms=2000
+  body: none
+  auth: inherit
+}
+
+params:query {
+  ms: 2000
+}
+
+settings {
+  encodeUrl: true
+}

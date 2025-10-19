@@ -1,0 +1,19 @@
+meta {
+  name: Move servo
+  type: http
+  seq: 7
+}
+
+get {
+  url: http://192.168.1.46/servo/move?angle=180
+  body: none
+  auth: inherit
+}
+
+params:query {
+  angle: 180
+}
+
+settings {
+  encodeUrl: true
+}

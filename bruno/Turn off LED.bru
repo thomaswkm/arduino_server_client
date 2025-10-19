@@ -1,0 +1,15 @@
+meta {
+  name: Turn off LED
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://192.168.1.46/led/off
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
